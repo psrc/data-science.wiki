@@ -2,7 +2,33 @@ This page is meant to be a grab bag list of processes we would like to automate 
 
 Please add your ideas here!
 
-1. Scripts to ease the cleaning of the household survey data
+1. Household survey data cleaning:
 a) smartphone traces
 b) web survey
+
+2. Jurisdictional data profiles (Chris will give a nicer moniker) 
+
+3. Census data import (tables needed in Elmer)
+
+4. Assessor parcel/building data processing (part of UrbanSim baseyear creation)
+
+5. Script-callable geocoding & QC function (utilizing our services and others as helpful, e.g. Bing API)
+
+6. Geocoding services creation (from address datasets)
+
+7. Process to split OFM population/household estimates to granular geography (e.g. parcel)
+
+8. Annual covered employment dataset processing
+
+9. Annual all-jobs estimates creation
+a) non-wage & salary
+b) exempt corporate officers, presumed wage & salary
+
+10. LODES adjustment
+
+11. Annual permit data
+
+
+
+
 
