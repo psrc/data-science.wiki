@@ -2,3 +2,7 @@ This page is meant to be a grab bag list of processes we would like to automate 
 
 Please add your ideas here!
 
+1. Scripts to ease the cleaning of the household survey data
+a) smartphone traces
+b) web survey
+
