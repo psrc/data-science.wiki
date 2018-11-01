@@ -1,4 +1,5 @@
 Welcome to the data-science wiki!
 
-The data science team designs systems and codes processes for the data department.  We script tools to reduce manual processing, duplicate efforts, and errors.  Our ultimate goal is to help the department use data efficiently to tell the compelling stories and answer important planning questions. We work in an agile, flexible manner to allow for new kinds of data and new ways to process data. In short, we are the data team for the data team.
+_The data science team designs systems and codes processes for the data department.  We script tools to reduce manual processing, duplicate efforts, and errors.  Our ultimate goal is to help the department use data efficiently to tell the compelling stories and answer important planning questions. We work in an agile, flexible manner to allow for new kinds of data and new ways to process data. In short, we are the data team for the data team._
+
 [[Processes to automate]]
