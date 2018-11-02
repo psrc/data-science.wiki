@@ -28,6 +28,13 @@ b) exempt corporate officers, presumed wage & salary
 
 11. Annual permit data
 
+12. Refine block-splitting scripts/methodology 
+a) fully automate sections requiring GIS
+b) develop input data format standards
+
+13. OFM April 1 published data for trends (population of cities and towns)
+a) cities and towns 
+b) annexations
 
 
 
