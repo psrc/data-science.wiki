@@ -16,23 +16,21 @@ b) web survey
 
 6. Geocoding services creation (from address datasets)
 
-7. Process to split OFM population/household estimates to granular geography (e.g. parcel)
+7. Annual covered employment dataset processing
 
-8. Annual covered employment dataset processing
-
-9. Annual all-jobs estimates creation
+8. Annual all-jobs estimates creation
 a) non-wage & salary
 b) exempt corporate officers, presumed wage & salary
 
-10. LODES adjustment
+9. LODES adjustment
 
-11. Annual permit data
+10. Annual permit data
 
-12. Refine block-splitting scripts/methodology 
+11. Refine block-splitting scripts/methodology 
 a) fully automate sections requiring GIS
 b) develop input data format standards
 
-13. OFM April 1 published data for trends (population of cities and towns)
+12. OFM April 1 published data for trends (population of cities and towns)
 a) cities and towns 
 b) annexations
 
