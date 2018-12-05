@@ -2,7 +2,7 @@
 
 ## Angela's data science learning moment
 
-In which Angela teaches us a cool thing she learned in her data science class
+In which Angela teaches us a cool thing she learned in her data science class.
 
 ## Review mission statement.
 
