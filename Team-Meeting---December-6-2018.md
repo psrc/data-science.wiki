@@ -10,9 +10,9 @@ The data science team designs systems and codes processes for the data departmen
 
 Process streamlining
 -	Household Survey Data Cleaning
-o	Mike and Angela
+	* Mike and Angela
 -	Assessor parcel/building data processing 
-o	Christy and Craig
+* Christy and Craig
 
 Elmer
 -	Census data
