@@ -16,9 +16,9 @@ Process streamlining
 
 Elmer
 -	Census data
-        *How we got the data in
+        * How we got the data in
 -	The structure
-	*Beta testing with users
+-       Beta testing with users
 -	Household travel survey
 -	Sandbox for learning
 
