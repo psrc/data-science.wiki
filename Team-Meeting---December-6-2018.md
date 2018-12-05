@@ -8,13 +8,13 @@ The data science team designs systems and codes processes for the data departmen
 
 ## Review Emerging Projects.
 
-Process streamlining
+**Process streamlining**
 -	Household Survey Data Cleaning
 	* Mike and Angela
 -	Assessor parcel/building data processing 
         * Christy and Craig
 
-Elmer
+**Elmer**
 -	Census data 
 ** How we got the data in
 ** The structure
@@ -22,7 +22,7 @@ Elmer
 -	Household travel survey
 -	Sandbox for learning
 
-Member profiles/ACS Web Map
+**Member profiles/ACS Web Map**
 
 ## General questions
 Organizing meetings/scrums etc. ?
