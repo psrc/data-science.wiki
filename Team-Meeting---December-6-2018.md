@@ -12,13 +12,13 @@ Process streamlining
 -	Household Survey Data Cleaning
 	* Mike and Angela
 -	Assessor parcel/building data processing 
-* Christy and Craig
+        * Christy and Craig
 
 Elmer
 -	Census data
-o	How we got the data in
-o	The structure
-o	Beta testing with users
+        *How we got the data in
+-	The structure
+	*Beta testing with users
 -	Household travel survey
 -	Sandbox for learning
 
