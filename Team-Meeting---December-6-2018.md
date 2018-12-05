@@ -1,5 +1,7 @@
 # Data Science Team meeting agenda
 
+## Angela's data science learning moment
+
 ## Review mission statement.
 
 Is anything missing? Should anything be removed?
