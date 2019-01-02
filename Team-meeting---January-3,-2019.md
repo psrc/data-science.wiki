@@ -13,3 +13,5 @@ Training - What type? How?
 
 Conferences? 
 
+Upcoming projects and automation, what's in the pipeline
+
