@@ -1,6 +1,6 @@
 ## Proposal
 
-Everyone on the data science team gets a subscription to DataCamp and/or Plural Sight.
+Everyone on the data science team gets a subscription to DataCamp, Plural Sight, or Coursera.
 
 Each individual chooses one course to start. We can also team up to take courses where it makes sense. We check in at the team meetings about how our learning is going.
 
