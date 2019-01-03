@@ -1,11 +1,18 @@
 
+Current users
+
 Christy and Mike: DataCamp
 
 [data camp](https://www.datacamp.com/)
 
+Chris: [Plural sight](https://www.pluralsight.com/)
+
+Needs - SQL, Git, Test-driven development, Agile Software, data viz, statistics, managing a data science team :), R
 
 Needs to be flexible with many levels
+
 Should include many topics
+
 Doesn't need to be the perfect one - let's get it going soon
 
 
