@@ -4,7 +4,7 @@ Everyone on the data science team gets a subscription to DataCamp, Plural Sight,
 
 Each individual chooses one course to start. We can also team up to take courses where it makes sense. We check in at the team meetings about how our learning is going.
 
-What you need to do now:
+What to do over the next week:
 
 1. Identify your top learning need(s)
 
