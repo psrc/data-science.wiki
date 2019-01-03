@@ -12,6 +12,16 @@ What you need to do:
 
 3. Share your choices with the group on this page.
 
+| Person  | Top Learning Needs | Which subscription |
+|---------|--------------------|--------------------|
+| Angela  |                    |                    |
+| Chris   |                    |                    |
+| Christy |                    |                    |
+| Craig   |                    |                    |
+| Diana   |                    |                    |
+| Michael |                    |                    |
+| Suzanne |                    |                    |
+
 Notes: Current users
 
 Christy and Mike: DataCamp
