@@ -14,7 +14,7 @@ What to do over the next week:
 
 | Person  | Top Learning Needs | Which subscription |
 |---------|--------------------|--------------------|
-| Angela  |                    |                    |
+| Angela  | SQL, R, Cloud-based services        |  Coursera          |
 | Chris   |                    |                    |
 | Christy |                    |                    |
 | Craig   |                    |                    |
@@ -30,6 +30,7 @@ Current price is $12.50 per month
 
 Chris: [Plural sight](https://www.pluralsight.com/)
 
+Angela: [Udemy](https://www.udemy.com/)
 
 Needs - SQL, Git, Test-driven development, Agile Software, data viz, statistics, managing a data science team :), R
 
