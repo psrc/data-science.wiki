@@ -1,4 +1,4 @@
-Proposal
+## Proposal
 
 Everyone on the data science team gets a subscription to DataCamp and/or Plural Sight.
 
