@@ -6,14 +6,13 @@ Each individual chooses one course to start. We can also team up to take courses
 
 What you need to do:
 
-1. Identify your top learning need
+1. Identify your top learning need(s)
 
-1. Choose your site
+2. Choose your site
 
-1. Share your choices with the group on this page
+3. Share your choices with the group on this page.
 
-
-Current users
+Notes: Current users
 
 Christy and Mike: DataCamp
 Current price is $12.50 per month
