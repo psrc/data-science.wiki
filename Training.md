@@ -33,7 +33,7 @@ Current price is $12.50 per month
 
 Chris: [Plural sight](https://www.pluralsight.com/)
 
-Angela: [Udemy](https://www.udemy.com/)
+Angela: I started taking this course [Statistics with R](https://www.coursera.org/specializations/statistics), also shopping around [Udemy](https://www.udemy.com/) for SQL and Tableau.
 
 Needs - SQL, Git, Test-driven development, Agile Software, data viz, statistics, managing a data science team :), R
 
