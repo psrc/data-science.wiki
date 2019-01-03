@@ -9,7 +9,7 @@ Elmer update and next steps - Chris
 Household Survey cross-tab generator- Suzanne
 
 Training - What type? How?
-
+https://github.com/psrc/data-science/wiki/Training
 
 Conferences? 
 
