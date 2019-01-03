@@ -20,7 +20,7 @@ What to do over the next week:
 | Craig   |                    |                    |
 | Diana   |                    |                    |
 | Michael |                    |                    |
-| Suzanne | data science team management                   |    Coursera                |
+| Suzanne | data science team management, machine learning                   |    Coursera                |
 
 Notes: Current users
 
