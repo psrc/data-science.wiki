@@ -22,6 +22,9 @@ What to do over the next week:
 | Michael |                    |                    |
 | Suzanne | data science team management, machine learning                   |    Coursera                |
 
+
+Suzanne- I started taking this one: https://www.coursera.org/learn/build-data-science-team/
+
 Notes: Current users
 
 Christy and Mike: DataCamp
