@@ -1,11 +1,26 @@
+Proposal
+
+Everyone on the data science team gets a subscription to DataCamp and/or Plural Sight.
+
+Each individual chooses one course to start. We can also team up to take courses where it makes sense. We check in at the team meetings about how our learning is going.
+
+What you need to do:
+
+1. Identify your top learning need
+
+1. Choose your site
+
+1. Share your choices with the group on this page
+
 
 Current users
 
 Christy and Mike: DataCamp
-
+Current price is $12.50 per month
 [data camp](https://www.datacamp.com/)
 
 Chris: [Plural sight](https://www.pluralsight.com/)
+
 
 Needs - SQL, Git, Test-driven development, Agile Software, data viz, statistics, managing a data science team :), R
 
