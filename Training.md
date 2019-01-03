@@ -14,7 +14,7 @@ What to do over the next week:
 
 | Person  | Top Learning Needs | Which subscription |
 |---------|--------------------|--------------------|
-| Angela  | SQL, R, Cloud-based services        |  Coursera          |
+| Angela  | SQL, R, Cloud-based services        |  DataCamp          |
 | Chris   |                    |                    |
 | Christy |                    |                    |
 | Craig   |                    |                    |
