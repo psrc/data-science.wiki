@@ -14,7 +14,7 @@ What to do over the next week:
 
 | Person  | Top Learning Needs | Which subscription |
 |---------|--------------------|--------------------|
-| Angela  | SQL, R, big data, fundamental knowledge of data structure        |  DataCamp          |
+| Angela  | SQL, R, big data, data model        |  DataCamp          |
 | Chris   |                    |                    |
 | Christy |                    |                    |
 | Craig   |                    |                    |
