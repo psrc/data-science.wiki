@@ -19,7 +19,7 @@ What to do over the next week:
 | Christy |                    |                    |
 | Craig   |                    |                    |
 | Diana   |                    |                    |
-| Michael |                    |                    |
+| Michael | R packages                   | Datacamp                   | 
 | Suzanne | data science team management, machine learning                   |    Coursera                |
 
 
