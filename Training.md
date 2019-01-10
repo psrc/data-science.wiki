@@ -24,6 +24,7 @@ What to do over the next week:
 
 
 Suzanne- I started taking this one: https://www.coursera.org/learn/build-data-science-team/
+
 Christy - https://www.coursera.org/learn/advanced-r
 
 Notes: Current users
