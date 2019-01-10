@@ -16,7 +16,7 @@ What to do over the next week:
 |---------|--------------------|--------------------|
 | Angela  | SQL, R, big data, data model        |  DataCamp          |
 | Chris   |                    |                    |
-| Christy |                    |                    |
+| Christy | Advanced R Programming                   | Coursera                   |
 | Craig   |                    |                    |
 | Diana   |                    |                    |
 | Michael | R packages                   | Datacamp                   | 
