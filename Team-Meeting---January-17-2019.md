@@ -1,7 +1,7 @@
 ## Projects
 * Elmer
 * Data Cleaning for Household Survey
-** Angela shares her dashboard visualization
+- Angela shares her dashboard visualization
 
 * Data stories or profiles from Elmer
 
@@ -9,7 +9,7 @@
 ## Upcoming
 2018 Baseyear database
 
-### Household Survey Reporting System
+### Household Survey Reports - what Suzanne's been up to
 - Survey fact finder connected to Elmer
 
 ## Learning
