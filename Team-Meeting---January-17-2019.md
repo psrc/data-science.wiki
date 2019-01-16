@@ -14,7 +14,7 @@
 
 ## Learning
 
-Training choices
+**Training choices**
 
 What Suzanne learned about in Building a Data Science Team
 * communication and interaction with other teams- how will we do this? how do we interface throughout the agency? embedded vs dedicated
