@@ -4,12 +4,12 @@
 - Angela shares her dashboard visualization
 
 * Data stories or profiles from Elmer
-
+* Household Survey Reports - what Suzanne's been up to
 
 ## Upcoming
 2018 Baseyear database
 
-### Household Survey Reports - what Suzanne's been up to
+
 - Survey fact finder connected to Elmer
 
 ## Learning
