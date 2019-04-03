@@ -12,6 +12,8 @@
 
 * Teams, communication
 
-* Items off the "to automate list"
+* Items off the "to automate list" - let's revisit
+
+[https://github.com/psrc/data-science/wiki/Processes-to-automate](https://github.com/psrc/data-science/wiki/Processes-to-automate)
 
 * Around the table updates
