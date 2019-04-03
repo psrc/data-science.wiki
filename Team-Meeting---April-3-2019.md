@@ -16,4 +16,6 @@
 
 [https://github.com/psrc/data-science/wiki/Processes-to-automate](https://github.com/psrc/data-science/wiki/Processes-to-automate)
 
+* Documentation concerns [https://github.com/psrc/data-science/wiki/Reproducibility](https://github.com/psrc/data-science/wiki/Reproducibility)
+
 * Around the table updates
