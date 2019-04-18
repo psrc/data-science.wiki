@@ -2,21 +2,21 @@ This page is meant to be a grab bag list of processes we would like to automate 
 
 Please add your ideas here!
 
-1. Household survey data cleaning:
+1. Household survey data cleaning: Going
 a) smartphone traces
 b) web survey
 
-2. Jurisdictional data profiles (Chris will give a nicer moniker) 
+2. Jurisdictional data profiles (Chris will give a nicer moniker) to do, Craig, long-term
 
-3. Census data reconcilation of different datasets and years (look at IPUMS)
+3. Census data reconcilation of different datasets and years (look at IPUMS) to do
 
-4. Assessor parcel/building data processing (part of UrbanSim baseyear creation)
+4. Assessor parcel/building data processing (part of UrbanSim baseyear creation) soon
 
-5. Script-callable geocoding & QC function (utilizing our services and others as helpful, e.g. Bing API)
+5a. Script-callable geocoding & QC function (utilizing our services and others as helpful, e.g. Bing API)
 Employment database as an example; permits, household survey
-6. Geocoding services creation (from address datasets)
+5b. Geocoding services creation (from address datasets) Christy has a repo - geocoding-services
 
-7. Annual covered employment dataset processing
+7. Annual covered employment dataset processing - start in Fall 2019, data should be migrated to elmer
 
 8. Annual all-jobs estimates creation
 a) non-wage & salary
