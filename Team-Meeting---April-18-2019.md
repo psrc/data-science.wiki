@@ -1,7 +1,7 @@
 ## Some guidance
 ### Try stuff and mess up - this is the time
-### Always involve others in your work. Make sure others can repeat your work - documentation
-### Along with all of this- giving and accepting criticism
+### Always involve others in your work. Make sure others can repeat your work - documentation. Just put it somewhere. Even e-mail.
+### Along with all of this- giving and accepting criticism is a real art for all of us to work on
 
 
 Household Survey info - inspiration
