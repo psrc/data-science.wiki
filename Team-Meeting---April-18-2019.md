@@ -1,0 +1,18 @@
+Household Survey info - inspiration
+[https://www.psrc.org/sites/default/files/tdm2019april10-pres-2107householdtravelsurveyresults.pdf](https://www.psrc.org/sites/default/files/tdm2019april10-pres-2107householdtravelsurveyresults.pdf)
+
+[https://www.theurbanist.org/2019/04/16/psrcs-2017-travel-survey-shows-transit-is-popular-free-parking-induces-driving/](https://www.theurbanist.org/2019/04/16/psrcs-2017-travel-survey-shows-transit-is-popular-free-parking-induces-driving/)
+
+Trends update
+
+Chris's update on consultant selection for database
+
+Items off the "to automate list" - let's revisit
+
+https://github.com/psrc/data-science/wiki/Processes-to-automate
+
+Documentation concerns https://github.com/psrc/data-science/wiki/Reproducibility
+
+Round the table
+
+Things you learned, like Angela's class stuff
