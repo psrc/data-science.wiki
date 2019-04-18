@@ -1,3 +1,9 @@
+## Some guidance
+### Try stuff and mess up - this is the time
+### Always involve others in your work. Make sure others can repeat your work - documentation
+### Along with all of this- giving and accepting criticism
+
+
 Household Survey info - inspiration
 [https://www.psrc.org/sites/default/files/tdm2019april10-pres-2107householdtravelsurveyresults.pdf](https://www.psrc.org/sites/default/files/tdm2019april10-pres-2107householdtravelsurveyresults.pdf)
 
