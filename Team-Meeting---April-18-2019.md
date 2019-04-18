@@ -1,6 +1,6 @@
 ## Philosophical moment
 ### Volume over perfection: Try stuff and mess up - this is the time
-### Always involve others in your work. Make sure others can repeat your work - documentation. Just put it somewhere. Even e-mail. Documentation concerns https://github.com/psrc/data-science/wiki/Reproducibility
+### But always involve others in your work. Make sure others can repeat your work - documentation. Just put it somewhere. Even e-mail. Documentation concerns https://github.com/psrc/data-science/wiki/Reproducibility
 ### Along with all of this- giving and accepting criticism is a real art for all of us to work on
 
 ## Why? Inspiration
