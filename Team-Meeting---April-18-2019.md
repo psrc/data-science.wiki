@@ -1,8 +1,9 @@
-## Some guidance
+## Philosophical moment
 ### Try stuff and mess up - this is the time
 ### Always involve others in your work. Make sure others can repeat your work - documentation. Just put it somewhere. Even e-mail.
 ### Along with all of this- giving and accepting criticism is a real art for all of us to work on
 
+Why are we doing this? So we can produce useful data for the agency---
 
 Household Survey info - inspiration
 [https://www.psrc.org/sites/default/files/tdm2019april10-pres-2107householdtravelsurveyresults.pdf](https://www.psrc.org/sites/default/files/tdm2019april10-pres-2107householdtravelsurveyresults.pdf)
