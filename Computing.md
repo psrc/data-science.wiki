@@ -10,7 +10,7 @@ I think the conclusion that I’m coming around to is this:
 Basic machines are probably fine for the data science team (members are Suzanne, Craig, Angela, Mike, Christy, Chris P., and Diana), but….
 We need to have resources for those exceptional times when there is something computationally expensive they need to do.
 
-Part of what is going on here is that 
+Part of what is going on here is that some of the people who were traditionally modelers are now re-labeled data scientists. So we need a dedicated resource.
 
 Here’s my thoughts on how to deal with that:
 a)	Allocate a few of the modeling servers to the data science team.  And/Or
