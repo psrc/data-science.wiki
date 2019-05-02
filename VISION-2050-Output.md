@@ -4,4 +4,4 @@ Many of the outputs from VISION 2050 are scripted but the summaries and visualiz
 ## What do the results look like so far?
 The scripting process is still being worked on, but take a quick look at what the summary in Markdown looks like so far:
 
-[VISION 2050 Summary Output](\\AWS-Prod-File01\Temp\2019May\helmann\vision-outputs.html)
+
