@@ -1,6 +1,7 @@
-Purpose: automatic the data cleaning process, minimize the data quality human errors and save staff time. 
+Purpose: To automate the data cleaning process, minimize the data quality human errors and save staff time. 
 
 code source: 
+
 https://github.com/psrc/travel-studies/tree/master/survey_data_cleaning
 https://github.com/psrc/data-science/tree/master/HHSurvey
 
