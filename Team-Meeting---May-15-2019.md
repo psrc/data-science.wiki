@@ -1,4 +1,4 @@
-1. Weekly summaries - Tuesday mornings
+1. Weekly summaries - Tuesday mornings (spend only five minutes, write only 1-2 things in each category)
  * What you finished
  * What you will do next week
  * Anything you're stuck on
