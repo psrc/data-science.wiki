@@ -4,6 +4,7 @@
  * Anything you're stuck on
 2. Interfacing with other data teams
 - should we set up joint meetings with applications and/or modeling?
-3. Brainstorming/Visioning for travel studies data stories  https://www.psrc.org/household-travel-survey-program
-3. Capacity for new projects
-4. Around the table
+3. Toolsie demo
+4. Brainstorming/Visioning for travel studies data stories  https://www.psrc.org/household-travel-survey-program
+5. Capacity for new projects
+6. Around the table
