@@ -34,7 +34,8 @@ b) develop input data format standards
 a) cities and towns 
 b) annexations
 
+13. Baseyear parcel layer & building records processing
 
-13. convert GIS shapefiles into GDB
+14. convert GIS shapefiles into GDB
 
 
