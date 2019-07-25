@@ -14,6 +14,9 @@ example: Macroforecast; what are the usual things we give them?; data marts, que
 
 * Elmer
 how can we bring in the transportation datasets
+
+ITS, sidewalk data, park and ride data, 
+
 where to start?
 Maybe: LODEs-based LUV product;  Macroforecasts;
 
