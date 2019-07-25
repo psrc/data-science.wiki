@@ -5,6 +5,10 @@
 
 * Replicable base year process (spatial automated stuff) 
 
+* Employment data
+
+* Callable geocoding function; address
+
 * **Data portal**; external to data, serving our planning partners
 example: Macroforecast; what are the usual things we give them?; data marts, query system like wsdot, shiny app drawing from elmer;
 where to start?
