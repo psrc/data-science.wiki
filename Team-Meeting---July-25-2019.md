@@ -10,7 +10,9 @@ example: Macroforecast; what are the usual things we give them?; data marts, que
 where to start?
 Maybe: LODEs-based LUV product;  Macroforecasts;
 
-building a generic to pull out data; similar to our survey app
+building a generic to pull out data; similar to our survey app, 
+
+app development
 
 
 new Data Science Team member
