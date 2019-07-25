@@ -7,10 +7,13 @@
 
 * Employment data
 
-* Callable geocoding function; address
+* Callable open source geocoding function; address
 
 * **Data portal**; external to data, serving our planning partners
 example: Macroforecast; what are the usual things we give them?; data marts, query system like wsdot, shiny app drawing from elmer;
+
+* Elmer
+how can we bring in the transportation datasets
 where to start?
 Maybe: LODEs-based LUV product;  Macroforecasts;
 
