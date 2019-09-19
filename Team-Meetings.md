@@ -15,3 +15,5 @@
 [[Team Meeting - May 30 2019]]
 
 [[Team Meeting - July 25 2019]]
+
+[[Team Meeting - September 19 2019]]
