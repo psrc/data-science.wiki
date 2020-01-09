@@ -1,6 +1,6 @@
-Data Science for Social Good*
-Polina Butrina, onboarding - what do we need to set a person up on our team
-Around the table about projects you are working on/ are coming up
+* Data Science for Social Good*
+* Polina Butrina, onboarding - what do we need to set a person up on our team
+* Around the table about projects you are working on/ are coming up
 
 *Program Overview
 
