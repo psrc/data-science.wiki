@@ -1,5 +1,5 @@
 * Data Science for Social Good*
-* Polina Butrina, onboarding - what do we need to set a person up on our team
+* Polina Butrina, new team member, [https://www.linkedin.com/in/polinabutrina/](https://www.linkedin.com/in/polinabutrina/) onboarding - what do we need to set a person up on our team; [https://github.com/psrc/data-science/wiki/Team-Member-onboarding ](https://github.com/psrc/data-science/wiki/Team-Member-onboarding )
 * Around the table about projects you are working on/ are coming up
 
 *Program Overview
