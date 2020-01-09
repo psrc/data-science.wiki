@@ -1,0 +1,3 @@
+* Elmer dataset to import and have responsibility over scripting, documenting
+* training on how to do data requests with the household travel survey, how to create tables needed
+* data story from 2019 travel survey data about women's travel; 2019 data story about mode share or other trends; scale up Seattle's data stories to the region 
