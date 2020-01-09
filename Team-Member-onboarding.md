@@ -5,3 +5,6 @@
 4. person should attend over the first year - Transportation Policy Board, Model User Group, Growth Management Policy Board, LUTAC, which other ones?
 5. person should go to internal data team meetings at least once: applications group, modeling group
 
+
+
+[[Polina Butrina onboarding]]
