@@ -10,7 +10,7 @@ b) web survey
 
 3. Census data reconcilation of different datasets and years (look at IPUMS) to do
 
-4. Assessor parcel/building data processing (part of UrbanSim baseyear creation) soon
+4. Baseyear parcel & building data processing (from county assessor websites) soon
 
 5a. Script-callable geocoding & QC function (utilizing our services and others as helpful, e.g. Bing API)
 Employment database as an example; permits, household survey
@@ -34,8 +34,8 @@ b) develop input data format standards
 a) cities and towns 
 b) annexations
 
-13. Baseyear parcel layer & building records processing
+13. Convert GIS shapefiles into ElmerGeo spatial
 
-14. convert GIS shapefiles into GDB
+14. Reproject EPSG 4326 coordinates to 2285 x,y in Sql Server (CLR function)
 
 
