@@ -3,6 +3,7 @@ Planning for R class
 - Materials
 - Who to invite
 - Who does what
+
 Elmer Status Update
 Travel Survey App update
 Next steps with Census Profiles
