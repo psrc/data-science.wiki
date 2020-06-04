@@ -2,9 +2,9 @@ This page is meant to be a grab bag list of processes we would like to automate 
 
 Please add your ideas here!
 
-1. Household survey data cleaning: Going
-a) smartphone traces
-b) web survey
+_1. Household survey data cleaning: Going_
+_a) smartphone traces_
+_b) web survey_
 
 2. Jurisdictional data profiles (Chris will give a nicer moniker) to do, Craig, long-term
 
@@ -16,11 +16,11 @@ b) web survey
 Employment database as an example; permits, household survey
 5b. Geocoding services creation (from address datasets) Christy has a repo - geocoding-services
 
-7. Annual covered employment dataset processing - start in Fall 2019, data should be migrated to elmer
+_7. Annual covered employment dataset processing - start in Fall 2019, data should be migrated to elmer_
 
 8. Annual all-jobs estimates creation
 a) non-wage & salary
-b) exempt corporate officers, presumed wage & salary
+_b) exempt corporate officers, presumed wage & salary_
 
 9. LODES adjustment
 
@@ -37,5 +37,7 @@ b) annexations
 13. Convert GIS shapefiles into ElmerGeo spatial
 
 14. Reproject EPSG 4326 coordinates to 2285 x,y in Sql Server (CLR function)
+
+15. Help migrate modeling data (e.g. baseyear) to Elmer, integrated with run input management
 
 
