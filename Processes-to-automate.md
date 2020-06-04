@@ -29,4 +29,6 @@ b) annexations
 
 *  Help migrate modeling data (e.g. baseyear) to Elmer, integrated with run input management
 
+[Completed Projects](https://github.com/psrc/data-science/wiki/Completed-Projects)
+
 
