@@ -7,13 +7,13 @@ Please add your ideas here!
 
 *  Baseyear parcel & building data processing (from county assessor websites) soon
 
-*  a. Script-callable geocoding & QC function (utilizing our services and others as helpful, e.g. Bing API)
-Employment database as an example; permits, household survey
-b. Geocoding services creation (from address datasets) Christy has a repo - geocoding-services
+*  Geocoding services creation (from address datasets) Christy has a repo - geocoding-services
 
-*  LODES adjustment
+*  Script-callable geocoding & QC function (utilizing our services and others as helpful, e.g. Bing API)
 
-*  Annual permit data
+*  LODES adjustment OR linear optimization to blockgroup from suppressed Alljobs estimates (supplanting adjLodes)
+
+*  Annual permit data processing
 
 *  Refine block-splitting scripts/methodology - parcelizing housing and pop estimates
 a) fully automate sections requiring GIS
