@@ -1,7 +1,7 @@
 This page is meant to be a grab bag list of processes we would like to automate in the department. Eventually we will organize this list by priority order.
 
 Please add your ideas here!
-* Jurisdictional data profiles (Chris will give a nicer moniker) to do, Craig, long-term
+*  Jurisdictional data profiles (Chris will give a nicer moniker) to do, Craig, long-term
 
 *  Census data reconcilation of different datasets and years (look at IPUMS) to do
 
@@ -28,6 +28,10 @@ b) annexations
 *  Reproject EPSG 4326 coordinates to 2285 x,y in Sql Server (CLR function)
 
 *  Help migrate modeling data (e.g. baseyear) to Elmer, integrated with run input management
+
+*  API etc automated Macroeconomic baseyear compilation process
+
+*  Translate Macro model into R code, integrated w/ other models
 
 ***
 [Completed Projects](https://github.com/psrc/data-science/wiki/Completed-Projects)
