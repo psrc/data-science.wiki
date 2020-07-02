@@ -22,3 +22,5 @@ CONSIDER OFFERING MORE SOFTWARE CARPENTRY
 [[VISION 2050 Output]]
 
 [[Team Member onboarding]]
+
+[[Ongoing and Upcoming Projects]]
