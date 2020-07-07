@@ -10,6 +10,7 @@ Core Team Functions:
 4. Technical Skill Building across the Agency and for our Member Jurisdictions (R, SQL, Python)
 
 CONSIDER OFFERING MORE SOFTWARE CARPENTRY
+
 [[Processes to automate]]
 
 [[Team Meetings]]
