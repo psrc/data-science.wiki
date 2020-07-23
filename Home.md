@@ -32,3 +32,5 @@ CONSIDER OFFERING MORE SOFTWARE CARPENTRY
 [[Team Member onboarding]]
 
 [[Ongoing and Upcoming Projects]]
+
+[[Team Goals]]
