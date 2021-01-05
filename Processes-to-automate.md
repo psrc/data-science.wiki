@@ -9,8 +9,6 @@ Please add your ideas here!
 
 *  Geocoding services creation (from address datasets) Christy has a repo - geocoding-services
 
-*  Script-callable geocoding & QC function (utilizing our services and others as helpful, e.g. Bing API)
-
 *  LODES adjustment OR linear optimization to blockgroup from suppressed Alljobs estimates (supplanting adjLodes)
 
 *  Annual permit data processing
@@ -22,10 +20,6 @@ b) develop input data format standards
 *  OFM April 1 published data for trends (population of cities and towns)
 a) cities and towns 
 b) annexations
-
-*  Convert GIS shapefiles into ElmerGeo spatial
-
-*  Reproject EPSG 4326 coordinates to 2285 x,y in Sql Server (CLR function)
 
 *  Help migrate modeling data (e.g. baseyear) to Elmer, integrated with run input management
 
