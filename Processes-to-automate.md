@@ -9,9 +9,9 @@ Please add your ideas here!
 
 *  Geocoding services creation (from address datasets) Christy has a repo - geocoding-services
 
-*  LODES adjustment OR linear optimization to blockgroup from suppressed Alljobs estimates (supplanting adjLodes)
+*  Linear optimization to blockgroup from suppressed Alljobs estimates (supplanting adjLodes)
 
-*  Annual permit data processing
+*  Annual permit data processing (pending decision to use permits or replace w/ assessor db)
 
 *  Refine block-splitting scripts/methodology - parcelizing housing and pop estimates
 a) fully automate sections requiring GIS
@@ -20,8 +20,6 @@ b) develop input data format standards
 *  OFM April 1 published data for trends (population of cities and towns)
 a) cities and towns 
 b) annexations
-
-*  Help migrate modeling data (e.g. baseyear) to Elmer, integrated with run input management
 
 *  API etc automated Macroeconomic baseyear compilation process
 
