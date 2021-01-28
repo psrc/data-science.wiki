@@ -1,13 +1,15 @@
-* Household survey data cleaning (Rulesy) Winter 2019
+* Household survey data cleaning (Rulesy) Q4 2019
 
-* Annual employment dataset processing: QCEW, ECO, PWS, [NWS], [Military] Spring 2020
+* Annual employment dataset processing: QCEW, ECO, PWS, [Military] Q1 2020
 
-* Employment data updating/rollout Spring 2020
+* Employment data updating/rollout Q2 2020
 
 * Travel Survey Data Explorer
 
-*  Convert GIS shapefiles into ElmerGeo spatial Summer 2020
+*  Convert GIS shapefiles into ElmerGeo spatial Q3 2020
 
-*  Reproject EPSG 4326 coordinates to 2285 x,y in Sql Server (CLR function) Fall 2020
+*  Reproject EPSG 4326 coordinates to 2285 x,y in Sql Server (CLR function) Q3 2020
 
-*  Script-callable geocoding & QC function (utilizing our services and others as helpful, e.g. Bing API) Winter 2020
+*  Script-callable geocoding & QC function (utilizing our services and others as helpful, e.g. Bing API) Q4 2020
+
+*  NWS employment processing/synthesis Q1 2021
