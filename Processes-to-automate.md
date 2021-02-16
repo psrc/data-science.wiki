@@ -1,6 +1,10 @@
 This page is meant to be a grab bag list of processes we would like to automate in the department. Eventually we will organize this list by priority order.
 
 Please add your ideas here!
+*  Elmer to portal scripts (for all major team datasets)
+
+* assistance to modelers for summarization
+
 *  Jurisdictional data profiles (Chris will give a nicer moniker) to do, Craig, long-term
 
 *  Census data reconcilation of different datasets and years (look at IPUMS) to do
