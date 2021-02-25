@@ -15,3 +15,5 @@
 * Script-callable geocoding & QC function (utilizing our services and others as helpful, e.g. Bing API) 2020Q4 
 
 * NWS employment processing/synthesis 2021Q1 
+
+** OFM April 1 published data for trends (population of cities and towns)
