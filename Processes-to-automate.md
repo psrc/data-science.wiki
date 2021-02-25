@@ -17,10 +17,6 @@ Please add your ideas here!
 
 *  Annual permit data processing (pending decision to use permits or replace w/ assessor db)
 
-*  Refine block-splitting scripts/methodology - parcelizing housing and pop estimates
-a) fully automate sections requiring GIS
-b) develop input data format standards
-
 *  OFM April 1 published data for trends (population of cities and towns)
 a) cities and towns 
 b) annexations
