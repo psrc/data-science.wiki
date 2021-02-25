@@ -2,9 +2,13 @@ This page is meant to be a grab bag list of processes we would like to automate 
 
 Please add your ideas here!
 ## Do this soon
+
 *  Elmer to portal scripts (for all major team datasets)
 
 * assistance to modelers for summarization
+
+*  OFM April 1 published data for trends (population of cities and towns)
+a) annexations - Try complete prior to July trend update
 
 ## Longer term to do
 *  Jurisdictional data profiles  to do, Craig, long-term
@@ -19,12 +23,9 @@ Please add your ideas here!
 
 *  Annual permit data processing (pending decision to use permits or replace w/ assessor db)
 
-*  OFM April 1 published data for trends (population of cities and towns)
-a) annexations
-
 *  API etc automated Macroeconomic baseyear compilation process
 
-*  Translate Macro model into R code, integrated w/ other models
+* Macro model Updates, integrated w/ other models, consideration with racial equity
 
 ***
 [Completed Projects](https://github.com/psrc/data-science/wiki/Completed-Projects)
