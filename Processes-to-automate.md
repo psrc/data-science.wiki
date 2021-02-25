@@ -3,6 +3,8 @@ This page is meant to be a grab bag list of processes we would like to automate 
 Please add your ideas here!
 ## Do this soon
 
+* Automate calendar reminders for dataset updates
+
 *  Elmer to portal scripts (for all major team datasets)
 
 * assistance to modelers for summarization
