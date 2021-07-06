@@ -25,8 +25,6 @@ a) annexations - Try complete prior to July trend update
 
 *  Annual permit data processing (pending decision to use permits or replace w/ assessor db)
 
-*  API etc automated Macroeconomic baseyear compilation process
-
 * Macro model Updates, integrated w/ other models, consideration with racial equity
 
 ***
