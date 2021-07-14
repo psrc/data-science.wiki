@@ -11,3 +11,5 @@
 4. 2021 Household Travel Survey: cleaning, weighting, QA/QC, summarization
 
 5. Heritage month data stories
+
+6. Housing Data implementation in Elmer
