@@ -11,6 +11,8 @@ Core Team Functions:
 
 CONSIDER OFFERING MORE SOFTWARE CARPENTRY
 
+[[Team Goals 2021 2022]]
+
 [[Processes to automate]]
 
 [[Team Meetings]]
