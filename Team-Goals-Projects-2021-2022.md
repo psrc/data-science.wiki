@@ -14,5 +14,9 @@
 
 6. Housing Data implementation in Elmer
 
+7. Continued Process automation
+
+
+
 
 What trainings?
