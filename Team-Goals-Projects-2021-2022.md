@@ -13,3 +13,6 @@
 5. Heritage month data stories
 
 6. Housing Data implementation in Elmer
+
+
+What trainings?
