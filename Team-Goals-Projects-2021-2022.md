@@ -8,7 +8,7 @@
 
 3. Support to the data portal
 
-4. 2021 Household Travel Survey: cleaning, weighting, QA/QC, summarization
+4. 2021 Household Travel Survey: cleaning, weighting, QA/QC, summarization; App updates
 
 5. Heritage month data stories
 
