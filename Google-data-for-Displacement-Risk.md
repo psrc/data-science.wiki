@@ -5,18 +5,22 @@ The data we needed to create was a measure of the distance to the nearest school
 
 Because Census tracts are so large, we wanted a way to represent some of the in tract variation. For that reason, we pulled data for the distance to each amenity for each zone. Then we aggregated up to the census tract by computing a weighted average distance across zones for each amentity. The weight in each zone was the number of households in the zone.
 
-These are input files:
+The script that runs the process is here: https://github.com/psrc/data-science/blob/master/google_data/google_places_data/get_distances/get_distances/get_distances.py
 
-The lat-long of each zone centroid:
-zone_file = 'zone_lat_long.csv'
+To use the script you need to set up a google api key.
 
-The tract associated with each zone and the number of households in the zone:
-tract_zone_hh_file = 'tract_zone_hh_file.csv'
-
-Output files. The distance from each zone centroid to each amenity
-zone_distances = 'zone_dist_amenity.csv'
-
-The weighted average distance to each amenity in the tract, across the zones.
-out_file = 'tract_dist_amenity.csv'
+### Input files
 
 The input files can be found here: https://github.com/psrc/data-science/tree/master/google_data/google_places_data
+
+1. The lat-long of each zone centroid: zone_file = **'zone_lat_long.csv'**
+
+2. The tract associated with each zone and the number of households in the zone: **'tract_zone_hh_file.csv'**
+
+### Output files
+ 
+1. The distance from each zone centroid to each amenity: zone_distances = 'zone_dist_amenity.csv'
+
+2. The weighted average distance to each amenity in the tract, across the zones: out_file = 'tract_dist_amenity.csv'
+
+
