@@ -1,0 +1,22 @@
+We used some data from the google api for [displacement risk mapping](https://www.psrc.org/displacement-risk-mapping).
+
+
+The data we needed to create was a measure of the distance to the nearest school, pharmacy, restaurant, and supermarket for each Census tract.
+
+Because Census tracts are so large, we wanted a way to represent some of the in tract variation. For that reason, we pulled data for the distance to each amenity for each zone. Then we aggregated up to the census tract by computing a weighted average distance across zones for each amentity. The weight in each zone was the number of households in the zone.
+
+These are input files:
+
+The lat-long of each zone centroid:
+zone_file = 'zone_lat_long.csv'
+
+The tract associated with each zone and the number of households in the zone:
+tract_zone_hh_file = 'tract_zone_hh_file.csv'
+
+Output files. The distance from each zone centroid to each amenity
+zone_distances = 'zone_dist_amenity.csv'
+
+The weighted average distance to each amenity in the tract, across the zones.
+out_file = 'tract_dist_amenity.csv'
+
+The input files can be found here: https://github.com/psrc/data-science/tree/master/google_data/google_places_data
