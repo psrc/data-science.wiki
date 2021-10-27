@@ -13,9 +13,10 @@ To use the script you need to set up a google api key.
 
 The input files can be found here: https://github.com/psrc/data-science/tree/master/google_data/google_places_data
 
-1. The lat-long of each zone centroid: zone_file = **'zone_lat_long.csv'**
+1. The lat-long of each zone centroid: zone_file = **'zone_lat_long.csv'** The zone lat-long file can be produced from the traffic analysis zones layer, used in the travel model. It is the 4,000 zone system.
 
 2. The tract associated with each zone and the number of households in the zone: **'tract_zone_hh_file.csv'**
+The households in the zone comes from the land use base year data for the number of households by zone. The travel modelers have this data readily available.
 
 ### Output files
  
