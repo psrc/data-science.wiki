@@ -16,7 +16,7 @@ The input files can be found here: https://github.com/psrc/data-science/tree/mas
 1. The lat-long of each zone centroid: zone_file = **'zone_lat_long.csv'** The zone lat-long file can be produced from the traffic analysis zones layer, used in the travel model. It is the 4,000 zone system.
 
 2. The tract associated with each zone and the number of households in the zone: **'tract_zone_hh_file.csv'**
-The households in the zone comes from the land use base year data for the number of households by zone. The travel modelers have this data readily available.
+The households in the zone comes from the land use base year data for the number of households by parcels. The travel modelers have this data readily available, as an input to SoundCast. First the data is aggregated to the zone level by grouping by zone id and summing the number of households. Next a tract was associated with each zone by finding which tract the zone centroid fell into.
 
 ### Output files
  
