@@ -6,8 +6,9 @@ Core Team Functions:
 
 1. App Creation/Model Building/Dashboarding
 2. Process Automation
-3. Building Data Warehouses, Data Pipelines, and Data Engineering
-4. Technical Skill Building across the Agency and for our Member Jurisdictions (R, SQL, Python)
+3. Tool development
+4. Building Data Warehouses, Data Pipelines, and Data Engineering
+5. Technical Skill Building across the Agency and for our Member Jurisdictions (R, SQL, Python)
 
 CONSIDER OFFERING MORE SOFTWARE CARPENTRY
 
