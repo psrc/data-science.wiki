@@ -38,3 +38,6 @@ CONSIDER OFFERING MORE SOFTWARE CARPENTRY
 
 [[Process Documentation]]
 
+
+[[Installing R, RStudio, and common libraries]]
+
