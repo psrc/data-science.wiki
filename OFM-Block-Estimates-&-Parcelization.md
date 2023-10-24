@@ -11,5 +11,5 @@ To get OFM block estimates into Elmer requires a 2-R-script process. To distribu
 
 3. **Parcelize block estimates**
 * `https://github.com/psrc/travel-modeling/blob/master/parcelizer/parcelization.py`
-* Select a vintage and a single block estimate year to parcelize (distribute block estimates to individual parcels). The script will return a shapefile of a single block estimate year. 
+* Select a vintage and a range of block estimate years to parcelize (distribute block estimates to individual parcels). The script will run a loop, returning a shapefile of a single block estimate year for each year in the range. 
 * NOTE: A vintage can have up to 10 years worth of estimates. Any estimate year within a post-Censal decade (bookended by the Decennial Census) can be updated by OFM. Run parcelizer script for each year in the vintage.
