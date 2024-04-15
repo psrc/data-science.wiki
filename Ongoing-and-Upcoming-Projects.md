@@ -8,16 +8,17 @@
 - Community Profiles support, RDI page
 - Centers Monitoring
 - LUV-IT dashboard 
+-?
 
 3. Travel Survey
-- cleaning
-- package building
 - updated 2023 app
-- summarization
+- 2023 summarization
+- 2025 prep
+
 
 4. Elmer
 - more land use data
-- 2023 travel survey data
+- 2023 travel survey data cleanup
 - optimization, maintenance
 - psrcelmerpy
 
@@ -28,5 +29,14 @@
 
  6. Package building
 - psrcplot / echarts4r
+
+7. RTP/ Modeling support
+- Base year
+- SoundCast and ActivitySim
+
+8. Trends leading with equity
+- Scoping happening now
+- Calendar: https://psrcwa.sharepoint.com/:w:/s/DataCommunications/ETzd_WPQGbxNhMHyh-w4b2oBPimgVonj2-YMJFkFaKLxBw?e=SSnnfS
+
 
 
