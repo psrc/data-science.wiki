@@ -11,7 +11,7 @@ Core Team Functions:
 5. Technical Skill Building across the Agency and for our Member Jurisdictions (R, SQL, Python)
 
 
-2024 Goal: More collaboration, less siloed knowledge, more cross-training, more documentation
+2024 Goal: More collaboration, less siloed knowledge, more cross-training
 What active steps to get there?
 
 
