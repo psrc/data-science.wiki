@@ -18,7 +18,7 @@
 
 4. Elmer
 - more land use data
-- 2023 travel survey data cleanup
+- 2023 travel survey data cleanup, finalization, documentation
 - optimization, maintenance
 - psrcelmerpy
 
