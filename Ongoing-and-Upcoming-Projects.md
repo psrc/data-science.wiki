@@ -38,5 +38,7 @@
 - Scoping happening now
 - Calendar: https://psrcwa.sharepoint.com/:w:/s/DataCommunications/ETzd_WPQGbxNhMHyh-w4b2oBPimgVonj2-YMJFkFaKLxBw?e=SSnnfS
 
+9. ArcGIS pro transition
+
 
 
