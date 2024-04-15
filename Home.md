@@ -10,7 +10,9 @@ Core Team Functions:
 4. Building Data Warehouses, Data Pipelines, and Data Engineering
 5. Technical Skill Building across the Agency and for our Member Jurisdictions (R, SQL, Python)
 
-CONSIDER OFFERING MORE SOFTWARE CARPENTRY
+
+2024 Goal: More collaboration, less siloed knowledge, more cross-training, more documentation
+What active steps to get there?
 
 
 
