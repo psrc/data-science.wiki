@@ -1,15 +1,20 @@
 1. Equity Tracker build out
-- data visualization
-- ETL
+- data visualization, echarts
+- maintenance and data update
 - code review
 - Elmer
 
 2. App and Dashboarding support
 - New ones?
 - Community Profiles support, RDI page
-- Centers Monitoring
-- LUV-IT dashboard 
+- Centers Monitoring dashboard
+- RTP Dashboard 
+- LUV-IT dashboard ?
 -?
+
+3. Centers Monitoring
+- Performance Metrics development
+- Data exploration
 
 3. Travel Survey
 - updated 2023 app
@@ -18,10 +23,9 @@
 - collaboration with other MPOs on tool building
 
 4. Elmer
-- more land use data
-- 2023 travel survey data cleanup, finalization, documentation
+- 2023 travel survey data cleanup, finalization, documentation, putting on portal
 - optimization, maintenance
-- psrcelmerpy
+# - psrcelmerpy
 
 5. Package building
 - psrcplot / echarts4r
