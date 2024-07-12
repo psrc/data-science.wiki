@@ -1,3 +1,33 @@
+
+
+Household travel survey program
+-	Tool creation for cleaning; Fixie 2.0, Rulesy
+-	Travel Survey Explorer App
+-	Improvements to the collaborative package travelSurveyTools
+-	Data analytics for 2023- Trends stories
+-	Survey implementation for 2025, including new approaches for underrepresented groups
+RTP
+-	Building summaries and tools
+-	Providing expertise in domain areas (modeling, transportation, health metrics, jobs data, etc)
+Advancement of Interactive Data Visualization and Web based tools
+-	Broadening the use of Shiny or other dashboards where appropriate
+-	Exploring and learning other options such as quarto and StoryMaps
+Trends Program
+-	Continuing opportunities for everyone to create trends (let me know)
+-	Better organization and coordination with Communications
+
+Equity Tracker
+-	Pipeline improvement support
+-	Data update
+
+R Studio conference
+Psrcelmerpy
+Psrcplot- kind of has been languishing but I used it all the time!
+ArcGIS pro transition
+SPA
+Multi-agency collaboration team to advance travel surveys
+
+
 1. Equity Tracker build out
 - data visualization, echarts
 - maintenance and data update
