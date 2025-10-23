@@ -14,7 +14,7 @@ Core Team Functions:
 2024 Goal: More collaboration, less siloed knowledge, more cross-training
 What active steps to get there?
 
-
+[[2025 Data Science Team Retreat]]
 
 [[Processes to automate]]
 
