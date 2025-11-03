@@ -19,7 +19,7 @@ Noon		Depart from PSRC office\
 3:30pm	End of off-site meeting
 
 
-## Presentation slide
+## Presentation slide (this was the only slide used in the retreat)
 
 **DISCUSSION THEMES**
 - Using/maintaining existing tools
@@ -30,7 +30,7 @@ Noon		Depart from PSRC office\
 
 
 ## Team Brainstorming
-Bullets below were sent anonymously via Mentimeter
+Bullets below were sent anonymously via Mentimeter\
 Double exclamation marks (“!!”) indicate additions from group discussions
 
 Discussion themes: reactions & other suggestions?
