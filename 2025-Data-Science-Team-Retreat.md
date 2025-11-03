@@ -30,8 +30,8 @@ Noon		Depart from PSRC office\
 
 
 ## Team Brainstorming
-Black bullets were sent anonymously via Mentimeter
-Green bullets (starting with “!!”) were additions from group discussions
+Bullets below were sent anonymously via Mentimeter
+Double exclamation marks (“!!”) indicate additions from group discussions
 
 Discussion themes: reactions & other suggestions?
 - GitHub can be better organized
