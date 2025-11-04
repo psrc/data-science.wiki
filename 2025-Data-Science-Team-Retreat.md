@@ -31,7 +31,8 @@ Noon		Depart from PSRC office\
 
 ## Team Brainstorming
 Bullets below were sent anonymously via Mentimeter\
-Double exclamation marks (“!!”) indicate additions from group discussions
+Double exclamation marks (“!!”) indicate additions from group discussions\
+Triple exclamation marks ("!!!") indicate additions from follow-up discussions
 
 Discussion themes: reactions & other suggestions?
 - GitHub can be better organized
@@ -68,6 +69,7 @@ Theme 1: GitHub
 - !! Repo owner or point person
 - !! Standards for branching, pushing code to repo
 - !! Outdated code? (travel-studies) archiving?
+- !!! Increase comfort level using GitHub; learn fundamentals/basics
 
 Theme 2: Documentation
 - I know there's documentation on a project, it's just hard to remember where it is
@@ -89,6 +91,10 @@ Theme 2: Documentation
 - With new file storage will all staff have access to all projects?
 - !! MediaWiki contains stale information, refresh content?
 - !! During experiment stage, code gets long. How to decide what to keep? How to keep code lean/clean? Use issues to specify stage of code? Keep a separate on J: drive?
+- !!! How to enforce documentation? What level of documentations? What are the expectations? Situation/project dependent?
+- !!! Media wiki for knitting together projects; GitHub wiki for individual repos?
+- !!! Consider platform options
+- !!! Train chatbot to help users figure out whether something has been done
 
 Theme 3: Code Review
 - What problems would we be solving with code review? 1) Verify concepts are correctly transformed into code. 2) Ensure understanding of what code does. 3) Help develop efficient code
